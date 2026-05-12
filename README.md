@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi! I'm Earl Turner Autore Moore, but I typically just go by my middle
+name Turner. I'm a student working towards my B.A.S. in Computer
+Systems Networking, and also work full time. I need to move into the
+IT field, but at the moment I'm working at One Call Care Management
+basically doing data entry for medical referrals and such. A favorite
+hobby of mine is playing kickball with my friends, another would be
+just taking walks, and a third would be getting sucked into watching
+YouTube for way too long.
 
-<!--
-**turnermoo/turnermoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm gladly looking forward to learning more about software defined
+networking and automation this semester!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Email: mooret2@students.fscj.edu
